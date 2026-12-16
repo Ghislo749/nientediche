@@ -21,7 +21,7 @@ body{margin:0;background:var(--pa);color:var(--ink);font:16px/1.5 "Schibsted Gro
 .lg button{font:500 12px "IBM Plex Mono",monospace;border:0;background:none;color:var(--ink);min-width:44px;height:34px;cursor:pointer}
 .lg button[aria-pressed=true]{background:var(--ink);color:var(--pa)}
 .ctl{display:flex;gap:8px;align-items:center}
-.th{width:34px;height:34px;border:1px solid var(--ink);border-radius:4px;background:none;color:var(--ink);cursor:pointer;display:grid;place-items:center;padding:0}.th svg{width:16px;height:16px}
+.tb{width:36px;height:36px;flex:none;border:1px solid var(--ink);border-radius:4px;background:none;color:var(--ink);cursor:pointer;display:grid;place-items:center;padding:0}.tb svg{width:16px;height:16px}
 button:focus-visible{outline:2px solid var(--rd);outline-offset:2px}
 .hero{padding:30px 20px 18px;border-bottom:2px solid var(--ink)}
 h1{margin:0;font:800 clamp(60px,18vw,84px)/.88 "Schibsted Grotesk",sans-serif;letter-spacing:-.045em}
@@ -82,7 +82,7 @@ footer{border-top:2px solid var(--ink);padding:20px 20px 48px;font-size:13px;col
 @media(prefers-reduced-motion:reduce){.rb,.rh .s{transition:none}}
 </style></head><body>
 <div class="wrap">
-<div class="top"><span class="mo">CASCINA I CARPINI</span><div class="ctl"><button class="th" id="th" type="button"></button><div class="lg" role="group" aria-label="Lingua / Language"><button type="button" data-l="it">IT</button><button type="button" data-l="en">EN</button></div></div></div>
+<div class="top"><span class="mo">CASCINA I CARPINI</span><div class="ctl"><button class="tb" id="th" type="button"></button><div class="lg" role="group" aria-label="Lingua / Language"><button type="button" data-l="it">IT</button><button type="button" data-l="en">EN</button></div></div></div>
 <div id="bt"></div>
 <header class="hero"><h1>Niente<br>di che</h1><p id="sty"></p></header>
 <div class="facts" id="facts"></div>
