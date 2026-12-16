@@ -20,6 +20,8 @@ body{margin:0;background:var(--pa);color:var(--ink);font:16px/1.5 "Schibsted Gro
 .lg{display:flex;border:1px solid var(--ink);border-radius:4px;overflow:hidden}
 .lg button{font:500 12px "IBM Plex Mono",monospace;border:0;background:none;color:var(--ink);min-width:44px;height:34px;cursor:pointer}
 .lg button[aria-pressed=true]{background:var(--ink);color:var(--pa)}
+.ctl{display:flex;gap:8px;align-items:center}
+.th{width:34px;height:34px;border:1px solid var(--ink);border-radius:4px;background:none;color:var(--ink);cursor:pointer;display:grid;place-items:center;padding:0}.th svg{width:16px;height:16px}
 button:focus-visible{outline:2px solid var(--rd);outline-offset:2px}
 .hero{padding:30px 20px 18px;border-bottom:2px solid var(--ink)}
 h1{margin:0;font:800 clamp(60px,18vw,84px)/.88 "Schibsted Grotesk",sans-serif;letter-spacing:-.045em}
@@ -80,7 +82,7 @@ footer{border-top:2px solid var(--ink);padding:20px 20px 48px;font-size:13px;col
 @media(prefers-reduced-motion:reduce){.rb,.rh .s{transition:none}}
 </style></head><body>
 <div class="wrap">
-<div class="top"><span class="mo">CASCINA I CARPINI · ANTEPRIMA</span></div>
+<div class="top"><span class="mo">CASCINA I CARPINI</span><div class="ctl"><button class="th" id="th" type="button"></button><div class="lg" role="group" aria-label="Lingua / Language"><button type="button" data-l="it">IT</button><button type="button" data-l="en">EN</button></div></div></div>
 <div id="bt"></div>
 <header class="hero"><h1>Niente<br>di che</h1><p id="sty"></p></header>
 <div class="facts" id="facts"></div>
@@ -153,7 +155,15 @@ const closeLb=()=>{$('#lb').classList.remove('on');$('#lt').innerHTML=''};$('#lx
 addEventListener('keydown',e=>{const lt=$('#lt');if($('#lb').classList.contains('on')){if(e.key==='Escape')closeLb();if(e.key==='ArrowRight')lt.scrollBy({left:lt.clientWidth,behavior:'smooth'});if(e.key==='ArrowLeft')lt.scrollBy({left:-lt.clientWidth,behavior:'smooth'})}});
 document.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>{L=b.dataset.l;try{localStorage.setItem('ndc-l',L)}catch(e){}render()});
 addEventListener('hashchange',bottle);
-L='it';
+const R=document.documentElement,mq=matchMedia('(prefers-color-scheme: dark)');
+const SUN='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v2.5M12 20v2.5M1.5 12H4M20 12h2.5M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/></svg>',MOON='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20.5 14.5A8.5 8.5 0 1 1 9.5 3.5a7 7 0 0 0 11 11z"/></svg>';
+const dark=()=>R.dataset.theme?R.dataset.theme==='dark':mq.matches;
+const paintTh=()=>{const d=dark(),b=$('#th');b.innerHTML=d?SUN:MOON;b.setAttribute('aria-label',L==='it'?(d?'Tema chiaro':'Tema scuro'):(d?'Light theme':'Dark theme'));b.title=b.getAttribute('aria-label')};
+try{const t=localStorage.getItem('ndc-t');if(t==='light'||t==='dark')R.dataset.theme=t}catch(e){}
+$('#th').onclick=()=>{const t=dark()?'light':'dark';R.dataset.theme=t;try{localStorage.setItem('ndc-t',t)}catch(e){}paintTh()};
+mq.addEventListener('change',paintTh);
+try{const l=localStorage.getItem('ndc-l');L=(l==='en'||l==='it')?l:(navigator.language||'it').toLowerCase().startsWith('it')?'it':'en'}catch(e){L='it'}
+const r0=render;render=function(){r0();paintTh();$('#lp').setAttribute('aria-label',L==='it'?'Foto precedente':'Previous photo');$('#ln').setAttribute('aria-label',L==='it'?'Foto successiva':'Next photo')};
 render();
 }
 </script></body></html>
