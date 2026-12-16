@@ -104,11 +104,11 @@ const num=v=>L==='it'?String(v).replace('.',','):String(v);
 const MI='gen feb mar apr mag giu lug ago set ott nov dic'.split(' '),ME='Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ');
 const dl=s=>{const[,m,d]=s.split('-').map(Number);return L==='it'?`${d} ${MI[m-1]}`:`${ME[m-1]} ${d}`};
 const cd=c=>{const x=c.date;if(!x)return '';if(Array.isArray(x)){const ds=x.map(s=>+s.slice(-2));return L==='it'?ds.join(', ')+' ott':'Oct '+ds.join(', ')}if(x.includes('/')){const[a,b]=x.split('/');const m=+a.slice(5,7);return L==='it'?`${+a.slice(-2)}–${+b.slice(-2)} ${MI[m-1]}`:`${ME[m-1]} ${+a.slice(-2)}–${+b.slice(-2)}`}return dl(x)};
-const U={it:{a:'DATA',b:'COSA',ferm:'g. 1–10',day:'Giorno',nt:'(non assaggiato) ',pr:'Giorno prima',nx:'Giorno dopo',kg:'kg di uva rimasta in vigna',bot:'bottiglie, 100 numerate',bar:'bar, fatti da solo',bottle:'Bottiglia',of:'di 100',art:'opera in arrivo',pair:'foto bottiglia + carta in arrivo',close:'Chiudi',ch:'Babo e temperatura per giorno, tocca un giorno'},
- en:{a:'DATE',b:'WHAT',ferm:'d. 1–10',day:'Day',nt:'(not tasted) ',pr:'Day before',nx:'Day after',kg:'kg of grapes left in the vineyard',bot:'bottles, 100 numbered',bar:'bar, made on its own',bottle:'Bottle',of:'of 100',art:'artwork coming',pair:'bottle + card photo coming',close:'Close',ch:'Babo and temperature by day, tap a day'}};
+const U={it:{a:'DATA',b:'COSA',ferm:'g. 1–10',day:'Giorno',nt:'(non assaggiato) ',pr:'Giorno prima',nx:'Giorno dopo',kg:'kg di uva rimasta in vigna',bot:'bottiglie prodotte',bar:'bar, fatti da solo',bottle:'Bottiglia',of:'di 100',art:'opera in arrivo',pair:'foto bottiglia + carta in arrivo',close:'Chiudi',ch:'Babo e temperatura per giorno, tocca un giorno'},
+ en:{a:'DATE',b:'WHAT',ferm:'d. 1–10',day:'Day',nt:'(not tasted) ',pr:'Day before',nx:'Day after',kg:'kg of grapes left in the vineyard',bot:'bottles produced',bar:'bar, made on its own',bottle:'Bottle',of:'of 100',art:'artwork coming',pair:'bottle + card photo coming',close:'Close',ch:'Babo and temperature by day, tap a day'}};
 const u=k=>U[L][k];
 const F=D.fermentation.days;
-function bottle(){const m=location.hash.match(/^#(\d{1,3})$/);const n=m?+m[1]:0;if(!n||n>100){$('#bt').innerHTML='';return}
+function bottle(){$('#bt').innerHTML='';return;const m=location.hash.match(/^#(\d{1,3})$/);const n=m?+m[1]:0;if(!n||n>100){$('#bt').innerHTML='';return}
  const k=String(n).padStart(3,'0'),b=BOTTLES[k]||{};
  $('#bt').innerHTML=`<section class="bt"><div class="hd"><b>N. ${k}</b><span class="mo mu">${u('of')}</span></div><div class="slots"><div class="slot">${b.art?`<img src="${esc(b.art)}" alt="">`:u('art')}</div><div class="slot">${b.pair?`<img src="${esc(b.pair)}" alt="">`:u('pair')}</div></div></section>`}
 function photoStrip(ks){if(!ks.length)return '';const s=LB.length;ks.forEach(k=>LB.push(k));

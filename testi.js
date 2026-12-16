@@ -17,7 +17,6 @@ const D = {
       "en": "White semi-sparkling wine, fermentation finished in the bottle, on its lees"
     },
     "bottles_total": 120,
-    "bottles_numbered": 100,
     "grapes_kg": 150,
     "sources_note": {
       "it": "Date e ore vengono dalle foto. Le note di degustazione sono mie, scritte durante la fermentazione. Dove manca un dato, manca.",
