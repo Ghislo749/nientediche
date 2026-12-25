@@ -137,8 +137,8 @@ const D = {
     {
       "id": "bottling",
       "title": {
-        "it": "Imbottigliato d'urgenza",
-        "en": "Bottled in a hurry"
+        "it": "Imbottigliamento",
+        "en": "Bottling"
       },
       "date": "2026-09-29",
       "time": "15:37–18:15",
