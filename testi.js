@@ -165,8 +165,8 @@ const D = {
         "2026-10-05"
       ],
       "text": {
-        "it": "Tre volte ho rimesso in sospensione lieviti e fecce nelle bottiglie. Poi basta: le ho lasciate depositare, per paura che troppa agitazione liberasse la poca CO2 nel collo della bottiglia (e per paura di riduzione dopo un assaggio).",
-        "en": "Three times I stirred the yeast and lees back up in the bottles. Then I stopped: I let them settle, afraid that too much shaking would release the little CO2 in the neck (and afraid of reduction after one tasting)."
+        "it": "Tre volte ho rimesso in sospensione lieviti e fecce nelle bottiglie. Poi basta: le ho lasciate depositare.",
+        "en": "Three times I stirred the yeast and lees back up in the bottles. Then I stopped: I let them settle."
       },
       "photos": [
         "20261001_125526",
