@@ -32,8 +32,8 @@ const D = {
       },
       "date": null,
       "text": {
-        "it": "Avevo bisogno di scaricare un po' la testa e di tempo per me. Faccio lo sviluppatore, sto al pc tutto il giorno: volevo una sfida diversa. Il vino lo faccio da dieci anni aiutando la famiglia, e so che durante la vendemmia gli uomini lasciano sempre indietro dell'uva. Così ho deciso di farlo.",
-        "en": "I needed to clear my head and have some time for myself. I'm a developer, on the PC all day: I wanted a different kind of challenge. I've been making wine for ten years helping my family, and I know that during harvest people always leave grapes behind. So I just decided to do it."
+        "it": "Avevo bisogno di scaricare un po' la testa e di tempo per me. Lavoro al computer tutto il giorno: volevo una sfida diversa. Il vino lo faccio da dieci anni aiutando la famiglia, e so che durante la vendemmia gli uomini lasciano sempre indietro dell'uva. Così ho deciso di farlo.",
+        "en": "I needed to clear my head and have some time for myself. I work at a computer all day: I wanted a different kind of challenge. I've been making wine for ten years helping my family, and I know that during harvest people always leave grapes behind. So I just decided to do it."
       },
       "voice": "ghislo",
       "photos": []
