@@ -221,7 +221,7 @@ const D = {
         "en": "The labels"
       },
       "date": "2026-12-23",
-      "time": "09:33–13:05",
+      "time": "09:33–13:30",
       "text": {
         "it": "Le etichette sono arrivate il 21: fogli arrotolati, da tagliare. Il 22 li ho tagliati. Il 23 ho etichettato a mano, una bottiglia alla volta.",
         "en": "The labels arrived on the 21st: rolled-up sheets, still to be cut. On the 22nd I cut them. On the 23rd I labelled by hand, one bottle at a time."
