@@ -213,6 +213,25 @@ const D = {
       },
       "data_ref": "lab",
       "photos": []
+    },
+    {
+      "id": "labels",
+      "title": {
+        "it": "Le etichette",
+        "en": "The labels"
+      },
+      "date": "2026-12-23",
+      "text": {
+        "it": "Le etichette sono arrivate il 21, credo: fogli arrotolati, da tagliare. Il 23 ho etichettato a mano, una bottiglia alla volta.",
+        "en": "The labels arrived on the 21st, I think: rolled-up sheets, still to be cut. On the 23rd I labelled by hand, one bottle at a time."
+      },
+      "photos": [
+        "etichette_1_rotolo",
+        "etichette_2_taglio",
+        "etichette_3_etichetta",
+        "etichette_4_scatola",
+        "etichette_5_gabbia"
+      ]
     }
   ],
   "fermentation": {
@@ -588,6 +607,41 @@ const D = {
       "alt": {
         "it": "La gabbia dall'alto",
         "en": "The cage from above"
+      }
+    },
+    "etichette_1_rotolo": {
+      "dt": null,
+      "alt": {
+        "it": "I fogli arrotolati",
+        "en": "The rolled-up sheets"
+      }
+    },
+    "etichette_2_taglio": {
+      "dt": null,
+      "alt": {
+        "it": "Il taglio dei fogli",
+        "en": "Cutting the sheets"
+      }
+    },
+    "etichette_3_etichetta": {
+      "dt": "2026-12-23",
+      "alt": {
+        "it": "L'etichetta, prima di metterla",
+        "en": "The label, before it goes on"
+      }
+    },
+    "etichette_4_scatola": {
+      "dt": "2026-12-23",
+      "alt": {
+        "it": "Bottiglie etichettate, nella scatola",
+        "en": "Labelled bottles, in the box"
+      }
+    },
+    "etichette_5_gabbia": {
+      "dt": "2026-12-23",
+      "alt": {
+        "it": "Etichettate a sinistra, da etichettare nella gabbia",
+        "en": "Labelled on the left, still to label in the cage"
       }
     }
   }
