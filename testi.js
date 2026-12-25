@@ -143,7 +143,7 @@ const D = {
       "date": "2026-09-29",
       "time": "15:37–18:15",
       "text": {
-        "it": "Assaggiando sembrava che gli zuccheri fossero spariti: secchissimo. Per un frizzante serve un po' di zucchero in bottiglia, quindi travaso molto chirurgico a caduta, sul pulito, e subito in bottiglia, tappo a corona. Almeno la CO2 ancora intrappolata, pensavo. 120 bottiglie.",
+        "it": "Assaggiando sembrava che gli zuccheri fossero spariti: secchissimo. Per un frizzante serve un po' di zucchero in bottiglia, quindi travaso molto chirurgico a caduta, sul pulito, e subito in bottiglia, tappo a corona. L'idea era di catturare almeno la CO2 ancora intrappolata. 120 bottiglie.",
         "en": "Tasting it, the sugar seemed gone: bone dry. A sparkling wine needs a bit of sugar in the bottle, so a very surgical racking by gravity, off the lees, and straight into bottles with crown caps. At least we'd catch the CO2 still trapped in it, I thought. 120 bottles."
       },
       "photos": [
